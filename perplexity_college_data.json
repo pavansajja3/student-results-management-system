@@ -1,0 +1,32 @@
+{
+  "131": {
+    "student_id": "131",
+    "name": "pavan",
+    "email": "pvan@gmail.com",
+    "phone": "8000877652",
+    "department": "computer science",
+    "year": 2023,
+    "enrollment_date": "2025-08-08",
+    "exam_results": {
+      "1311": {
+        "exam_id": "1311",
+        "subject": "coor",
+        "exam_date": "2023-04-09",
+        "max_marks": 100.0,
+        "obtained_marks": 67.0,
+        "percentage": 67.0,
+        "grade": "B"
+      }
+    }
+  },
+  "1319114108": {
+    "student_id": "1319114108",
+    "name": "pavankumar sajja",
+    "email": "pavansajja3@gmail.com",
+    "phone": "9087654329",
+    "department": "Computer Science",
+    "year": 1,
+    "enrollment_date": "2025-08-08",
+    "exam_results": {}
+  }
+}

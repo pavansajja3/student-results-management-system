@@ -1,0 +1,14 @@
+{
+  "admin": {
+    "password": "scrypt:32768:8:1$wps2Tgw0UfebWjzG$c5f1448baa3e9adc657df5229038abd32e29875cf4a26fc7396f00327c8b815e3350cea9c763aeeed3671144dd5c49ff80549287bfdb38fb558a5708be9b8bc5",
+    "role": "admin",
+    "name": "System Administrator",
+    "email": "admin@perplexity.edu"
+  },
+  "faculty": {
+    "password": "scrypt:32768:8:1$lVzlAdlMTHpzTlQi$5c494a11633613657c42dc8934e5434a92f1db70d292ea1ab7533c373d6ddaff6ccd4747e002fc82a3764543b8c72da79f17eaa6d406b30bdedb158126c9bf45",
+    "role": "faculty",
+    "name": "Faculty Member",
+    "email": "faculty@perplexity.edu"
+  }
+}
